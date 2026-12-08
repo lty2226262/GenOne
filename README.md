@@ -36,7 +36,7 @@ We're developing **GenOne v2** with a faster **pixel-space decoder** that predic
 
 - **Generate once, render multiple views.** Represent shared scene content with a compact set of global scene tokens.
 - **Efficient generation.** Achieve **10.4× faster sampling** than the per-view variant.
-- **A diffusable latent space.** Support multiple tasks within the same scene-token space, including image-to-video generation, video super-resolution, and generation of additional camera views.
+- **A diffusable latent space.** Support multiple tasks within the same scene-token space, demostrating image-to-video generation, video super-resolution, and generation of additional camera views.
 
 ## 📄 Overview
 
