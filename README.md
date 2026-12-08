@@ -40,7 +40,7 @@ We're developing **GenOne v2** with a faster **pixel-space decoder** that predic
 
 ## 📄 Overview
 
-**GenOne** is a framework for multi-camera driving video generation. A scene tokenizer consolidates synchronized camera observations into shared scene tokens, and a flow-matching model generates new scenes in this representation. A decoder conditioned on camera rays and timestamps renders multiple video views from the same scene tokens.
+**GenOne** is a framework for multi-camera driving video reconstruction and generation. GenOne uses a Q-Former to aggregate synchronized observations into a shared sequence of scene tokens. An SRT-style decoder, conditioned on camera rays and timestamps, reconstructs multi-camera videos from this representation. Conditional flow matching generates new scenes directly in the same token space.
 
 Visit our [project page](https://lty2226262.github.io/genone/) for video demos, comparisons, and runtime details, or read the [paper](https://arxiv.org/abs/2611.41524) for the full method and results.
 
